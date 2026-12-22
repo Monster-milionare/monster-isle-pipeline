@@ -1,0 +1,69 @@
+{
+ "horario_brt": "18:30",
+ "hashtags": "#roblox #robloxgames #monsterisle #robloxmonsters #robloxbrasil",
+ "posts": [
+  {
+   "dia": 1,
+   "data": "2026-12-21",
+   "arquivo": null,
+   "aprovado": true,
+   "manual": true,
+   "obs": "teaser animado v2 (postado a mao nas 3 redes em 21/12)"
+  },
+  {
+   "dia": 2,
+   "data": "2026-12-22",
+   "arquivo": "dia01_apresentacao_short.mp4",
+   "aprovado": true,
+   "titulo_youtube": "I made a Roblox game where you catch monsters with bait!",
+   "legenda": "Catch monsters with bait! Capture monstrinhos com isca! Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
+   "comentario": "Which monster would you catch first? / Qual monstro você capturaria primeiro?"
+  },
+  {
+   "dia": 3,
+   "data": "2026-12-23",
+   "arquivo": "dia02_lendario_short.mp4",
+   "aprovado": true,
+   "titulo_youtube": "Wait for the LEGENDARY monster... (Roblox)",
+   "legenda": "The legendary drop. A captura lendária. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
+   "comentario": "Common, rare, epic or legendary? Which rarity is your goal? / Qual raridade é sua meta?"
+  },
+  {
+   "dia": 4,
+   "data": "2026-12-24",
+   "arquivo": "dia03_chefe_short.mp4",
+   "aprovado": true,
+   "titulo_youtube": "Can you beat this CRAB BOSS? (Roblox)",
+   "legenda": "Boss fight: crab edition. Luta contra o chefe caranguejo. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
+   "comentario": "Would you beat it on the first try? / Você vence de primeira?"
+  },
+  {
+   "dia": 5,
+   "data": "2026-12-25",
+   "arquivo": "dia04_mutacao_short.mp4",
+   "aprovado": true,
+   "titulo_youtube": "A DIAMOND monster just spawned! (Roblox)",
+   "legenda": "Diamond mutation spotted. Mutação diamante encontrada. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
+   "comentario": "What should we name this one? / Que nome damos a esse?"
+  },
+  {
+   "dia": 6,
+   "data": "2026-12-26",
+   "arquivo": "dia05_renda_short.mp4",
+   "aprovado": true,
+   "titulo_youtube": "My monsters earn coins while I'm away (Roblox)",
+   "legenda": "My monsters earn coins while I'm away. Meus monstrinhos ganham moedas enquanto eu tô fora. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
+   "comentario": "How many coins would you collect? / Quantas moedas você juntaria?",
+   "obs": "reserva aprovada (renda); o quase_lendario ainda espera aprovacao do Andre"
+  },
+  {
+   "dia": 7,
+   "data": "2026-12-27",
+   "arquivo": "dia06_gelo_short.mp4",
+   "aprovado": true,
+   "titulo_youtube": "The ICE ISLAND is insane (Roblox)",
+   "legenda": "Welcome to the ice island. Bem-vindo à ilha de gelo. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
+   "comentario": "Ice or fire, which island is your favorite? / Gelo ou fogo, qual ilha você prefere?"
+  }
+ ]
+}
