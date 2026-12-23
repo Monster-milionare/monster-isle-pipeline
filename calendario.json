@@ -17,7 +17,9 @@
    "aprovado": true,
    "titulo_youtube": "I made a Roblox game where you catch monsters with bait!",
    "legenda": "Catch monsters with bait! Capture monstrinhos com isca! Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
-   "comentario": "Which monster would you catch first? / Qual monstro você capturaria primeiro?"
+   "comentario": "Which monster would you catch first? / Qual monstro você capturaria primeiro?",
+   "manual": true,
+   "obs": "YouTube e Instagram programados a mao pelo navegador em 23/12 (o robo pula para nao duplicar)"
   },
   {
    "dia": 3,
@@ -26,7 +28,9 @@
    "aprovado": true,
    "titulo_youtube": "Wait for the LEGENDARY monster... (Roblox)",
    "legenda": "The legendary drop. A captura lendária. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
-   "comentario": "Common, rare, epic or legendary? Which rarity is your goal? / Qual raridade é sua meta?"
+   "comentario": "Common, rare, epic or legendary? Which rarity is your goal? / Qual raridade é sua meta?",
+   "manual": true,
+   "obs": "YouTube e Instagram programados a mao pelo navegador em 23/12 (o robo pula para nao duplicar)"
   },
   {
    "dia": 4,
@@ -35,7 +39,9 @@
    "aprovado": true,
    "titulo_youtube": "Can you beat this CRAB BOSS? (Roblox)",
    "legenda": "Boss fight: crab edition. Luta contra o chefe caranguejo. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
-   "comentario": "Would you beat it on the first try? / Você vence de primeira?"
+   "comentario": "Would you beat it on the first try? / Você vence de primeira?",
+   "manual": true,
+   "obs": "YouTube e Instagram programados a mao pelo navegador em 23/12 (o robo pula para nao duplicar)"
   },
   {
    "dia": 5,
@@ -44,7 +50,9 @@
    "aprovado": true,
    "titulo_youtube": "A DIAMOND monster just spawned! (Roblox)",
    "legenda": "Diamond mutation spotted. Mutação diamante encontrada. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
-   "comentario": "What should we name this one? / Que nome damos a esse?"
+   "comentario": "What should we name this one? / Que nome damos a esse?",
+   "manual": true,
+   "obs": "YouTube e Instagram programados a mao pelo navegador em 23/12 (o robo pula para nao duplicar)"
   },
   {
    "dia": 6,
@@ -54,7 +62,8 @@
    "titulo_youtube": "My monsters earn coins while I'm away (Roblox)",
    "legenda": "My monsters earn coins while I'm away. Meus monstrinhos ganham moedas enquanto eu tô fora. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
    "comentario": "How many coins would you collect? / Quantas moedas você juntaria?",
-   "obs": "reserva aprovada (renda); o quase_lendario ainda espera aprovacao do Andre"
+   "obs": "reserva aprovada (renda); o quase_lendario ainda espera aprovacao do Andre; YouTube e Instagram programados a mao pelo navegador em 23/12 (o robo pula para nao duplicar)",
+   "manual": true
   },
   {
    "dia": 7,
@@ -63,7 +72,9 @@
    "aprovado": true,
    "titulo_youtube": "The ICE ISLAND is insane (Roblox)",
    "legenda": "Welcome to the ice island. Bem-vindo à ilha de gelo. Coming soon to Roblox / Em breve no Roblox (jogo em desenvolvimento).",
-   "comentario": "Ice or fire, which island is your favorite? / Gelo ou fogo, qual ilha você prefere?"
+   "comentario": "Ice or fire, which island is your favorite? / Gelo ou fogo, qual ilha você prefere?",
+   "manual": true,
+   "obs": "YouTube e Instagram programados a mao pelo navegador em 23/12 (o robo pula para nao duplicar)"
   }
  ]
 }
