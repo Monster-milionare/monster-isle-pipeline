@@ -19,7 +19,7 @@ def _cred():
     return creds
 
 
-def enviar(video: Path, titulo: str, descricao: str, para_criancas: bool = True) -> str:
+def enviar(video: Path, titulo: str, descricao: str, para_criancas: bool = False) -> str:
     yt = build("youtube", "v3", credentials=_cred())
     body = {
         "snippet": {"title": titulo[:100], "description": descricao[:4900],

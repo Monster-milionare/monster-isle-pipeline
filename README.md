@@ -6,8 +6,8 @@ O **TikTok** não libera postagem automática para conta pequena: ele é program
 - `calendario.json`: o vídeo, o título e a legenda de cada dia. Só sai o que tiver `"aprovado": true`.
 - `videos/`: os vídeos em pedaços de 3,6 MB (`.part00`, `.part01`...) e o `.sha256` de cada um.
 - `state/publicados.json`: o que já saiu (id do YouTube e do Instagram de cada dia).
-- Regras do briefing: só posta vídeo aprovado, "em breve" sem data, sem prometer o que o jogo não tem,
-  YouTube marcado como conteúdo para crianças.
+- Regras do briefing: só posta vídeo aprovado, o jogo já saiu (16+), sem prometer o que o jogo não tem,
+  YouTube SEMPRE marcado como "não é conteúdo para crianças".
 
 ## Ligar (uma vez)
 

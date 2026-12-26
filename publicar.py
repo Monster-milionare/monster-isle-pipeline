@@ -116,7 +116,7 @@ def main():
                     (RAIZ / "token.json").write_text(os.environ["YOUTUBE_TOKEN_JSON"], encoding="utf-8")
                 import youtube
                 vid = youtube.enviar(video, post["titulo_youtube"], descricao(cal, post),
-                                     para_criancas=post.get("para_criancas", True))
+                                     para_criancas=post.get("para_criancas", False))
                 reg["youtube"] = vid
                 reg["youtube_em"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
                 print(f"[monster] YouTube OK: https://youtube.com/shorts/{vid}")
